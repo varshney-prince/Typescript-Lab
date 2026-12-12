@@ -1,0 +1,122 @@
+import {
+  Boxes,
+  Braces,
+  Component,
+  GitBranch,
+  Layers,
+  Package,
+  Puzzle,
+  Rocket,
+  ShieldCheck,
+  SlidersHorizontal,
+  Sparkles,
+  Waypoints,
+  Zap,
+} from 'lucide-react';
+import type { Module } from '@/content/types';
+
+export const moduleIcon: Record<Module['icon'], typeof Rocket> = {
+  rocket: Rocket,
+  layers: Layers,
+  puzzle: Puzzle,
+  boxes: Boxes,
+  'git-branch': GitBranch,
+  zap: Zap,
+  sparkles: Sparkles,
+  component: Component,
+  sliders: SlidersHorizontal,
+  braces: Braces,
+  package: Package,
+  shield: ShieldCheck,
+  waypoints: Waypoints,
+};
+
+export const accentMap: Record<
+  Module['accent'],
+  { gradient: string; text: string; bg: string; ring: string; dot: string }
+> = {
+  blue: {
+    gradient: 'from-brand-500 to-brand-700',
+    text: 'text-brand-600 dark:text-brand-300',
+    bg: 'bg-brand-500/10',
+    ring: 'ring-brand-500/20',
+    dot: 'bg-brand-500',
+  },
+  violet: {
+    gradient: 'from-violet-500 to-violet-700',
+    text: 'text-violet-600 dark:text-violet-300',
+    bg: 'bg-violet-500/10',
+    ring: 'ring-violet-500/20',
+    dot: 'bg-violet-500',
+  },
+  emerald: {
+    gradient: 'from-emerald-500 to-emerald-700',
+    text: 'text-emerald-600 dark:text-emerald-300',
+    bg: 'bg-emerald-500/10',
+    ring: 'ring-emerald-500/20',
+    dot: 'bg-emerald-500',
+  },
+  amber: {
+    gradient: 'from-amber-500 to-orange-700',
+    text: 'text-amber-600 dark:text-amber-300',
+    bg: 'bg-amber-500/10',
+    ring: 'ring-amber-500/20',
+    dot: 'bg-amber-500',
+  },
+  rose: {
+    gradient: 'from-rose-500 to-rose-700',
+    text: 'text-rose-600 dark:text-rose-300',
+    bg: 'bg-rose-500/10',
+    ring: 'ring-rose-500/20',
+    dot: 'bg-rose-500',
+  },
+  cyan: {
+    gradient: 'from-cyan-500 to-cyan-700',
+    text: 'text-cyan-600 dark:text-cyan-300',
+    bg: 'bg-cyan-500/10',
+    ring: 'ring-cyan-500/20',
+    dot: 'bg-cyan-500',
+  },
+  indigo: {
+    gradient: 'from-indigo-500 to-indigo-700',
+    text: 'text-indigo-600 dark:text-indigo-300',
+    bg: 'bg-indigo-500/10',
+    ring: 'ring-indigo-500/20',
+    dot: 'bg-indigo-500',
+  },
+  orange: {
+    gradient: 'from-orange-500 to-orange-700',
+    text: 'text-orange-600 dark:text-orange-300',
+    bg: 'bg-orange-500/10',
+    ring: 'ring-orange-500/20',
+    dot: 'bg-orange-500',
+  },
+  fuchsia: {
+    gradient: 'from-fuchsia-500 to-fuchsia-700',
+    text: 'text-fuchsia-600 dark:text-fuchsia-300',
+    bg: 'bg-fuchsia-500/10',
+    ring: 'ring-fuchsia-500/20',
+    dot: 'bg-fuchsia-500',
+  },
+  sky: {
+    gradient: 'from-sky-500 to-sky-700',
+    text: 'text-sky-600 dark:text-sky-300',
+    bg: 'bg-sky-500/10',
+    ring: 'ring-sky-500/20',
+    dot: 'bg-sky-500',
+  },
+  teal: {
+    gradient: 'from-teal-500 to-teal-700',
+    text: 'text-teal-600 dark:text-teal-300',
+    bg: 'bg-teal-500/10',
+    ring: 'ring-teal-500/20',
+    dot: 'bg-teal-500',
+  },
+  lime: {
+    gradient: 'from-lime-500 to-lime-700',
+    text: 'text-lime-600 dark:text-lime-300',
+    bg: 'bg-lime-500/10',
+    ring: 'ring-lime-500/20',
+    dot: 'bg-lime-500',
+  },
+};
